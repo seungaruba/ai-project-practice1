@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ClinAlert | Clinical Decision Support</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:#0f172a;color:#1e293b;line-height:1.6}
+section{padding:60px 10%}
+
+.hero{
+background:linear-gradient(135deg,#2563eb,#06b6d4,#7c3aed);
+color:white;
+text-align:center;
+padding:120px 10%;
+}
+
+.hero h1{font-size:3.2rem;margin-bottom:20px}
+.hero p{max-width:750px;margin:auto;font-size:1.15rem;opacity:.95}
+
+.container{max-width:1100px;margin:auto}
+
+.section-title{
+font-size:2rem;
+margin-bottom:20px;
+color:#0f172a
+}
+
+.about{background:#f8fafc}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:30px;
+margin-top:40px
+}
+
+.card{
+background:white;
+padding:28px;
+border-radius:14px;
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+transition:.3s
+}
+
+.card:hover{transform:translateY(-6px)}
+
+.feature{
+background:linear-gradient(145deg,#ffffff,#f1f5f9);
+padding:30px;
+border-radius:14px;
+box-shadow:0 8px 25px rgba(0,0,0,.08)
+}
+
+.steps{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+gap:25px;
+margin-top:40px
+}
+
+.step{
+background:white;
+padding:28px;
+border-radius:14px;
+box-shadow:0 10px 30px rgba(0,0,0,.07)
+}
+
+.impact{
+background:linear-gradient(180deg,#f8fafc,#e2e8f0)
+}
+
+.footer{
+background:#020617;
+color:#94a3b8;
+text-align:center;
+padding:40px 10%
+}
+
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+<h1>ClinAlert</h1>
+<p>An intelligent clinical support and notification system that helps healthcare workers access guideline‑based knowledge instantly while ensuring timely clinical action for patients requiring ARV regimen switches.</p>
+</section>
+
+<section class="about">
+<div class="container">
+<h2 class="section-title">About ClinAlert</h2>
+<p>
+ClinAlert is an intelligent clinical support and notification system designed to improve healthcare service delivery by bridging critical knowledge gaps among healthcare workers while ensuring timely clinical actions for patients requiring regimen adjustments. Healthcare providers often require quick guidance from national treatment guidelines during patient consultations, but accessing these documents in real time can be challenging due to their volume and complexity.
+</p>
+
+<p style="margin-top:15px">
+ClinAlert simplifies this process by providing a searchable knowledge base that delivers instant answers to service delivery questions derived from national treatment protocols. By making guideline information easily accessible, ClinAlert supports healthcare workers in making confident and informed clinical decisions.
+</p>
+</div>
+</section>
+
+<section>
+<div class="container">
+<h2 class="section-title">Problems ClinAlert Solves</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Knowledge Gaps</h3>
+<p>Healthcare workers often need quick access to service delivery guidance from national treatment guidelines during patient consultations.</p>
+</div>
+
+<div class="card">
+<h3>Delayed Clinical Action</h3>
+<p>Patients eligible for ARV regimen switches are sometimes not identified or acted upon in time due to communication gaps.</p>
+</div>
+
+<div class="card">
+<h3>Fragmented Communication</h3>
+<p>Clinicians, pharmacists and monitoring teams may lack timely coordination when clinical actions are required.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<section>
+<div class="container">
+<h2 class="section-title">Key Capabilities</h2>
+
+<div class="grid">
+
+<div class="feature">
+<h3>Guideline Knowledge Base</h3>
+<p>Healthcare workers can ask questions and instantly receive guideline‑based answers on standard service delivery practices.</p>
+</div>
+
+<div class="feature">
+<h3>Clinical Alert System</h3>
+<p>ClinAlert automatically notifies clinicians and program teams when a patient eligible for regimen switch is reported.</p>
+</div>
+
+<div class="feature">
+<h3>Structured Case Reporting</h3>
+<p>Healthcare workers submit incident reports capturing key patient information and upcoming clinic visit dates.</p>
+</div>
+
+<div class="feature">
+<h3>Improved Care Coordination</h3>
+<p>The system ensures clinicians and stakeholders prepare ahead of a patient's next visit for timely clinical intervention.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<section>
+<div class="container">
+<h2 class="section-title">How ClinAlert Works</h2>
+
+<div class="steps">
+
+<div class="step">
+<h3>1. Identify Patient</h3>
+<p>A healthcare worker identifies a patient who may require an ARV regimen switch.</p>
+</div>
+
+<div class="step">
+<h3>2. Submit Report</h3>
+<p>The healthcare worker submits a structured report including clinical details and next visit date.</p>
+</div>
+
+<div class="step">
+<h3>3. Automated Alerts</h3>
+<p>The system sends notifications to clinicians, pharmacists and program teams.</p>
+</div>
+
+<div class="step">
+<h3>4. Timely Action</h3>
+<p>The care team prepares ahead of the patient's visit to review and adjust treatment if required.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<section>
+<div class="container">
+<h2 class="section-title">Regimen Switch Incidence Form</h2>
+<p style="max-width:800px;margin-bottom:30px">
+Healthcare workers can submit a report when a patient eligible for an ARV regimen switch is identified. The report captures key clinical information and notifies relevant stakeholders so they can prepare for the patient's next visit.
+</p>
+
+<div style="background:white;padding:20px;border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.08);overflow:auto">
+<iframe src="https://docs.google.com/forms/d/e/1FAIpQLSfyqoRRpUIpZuNwrpyEO0RsqPDjHVUZvTRXuRV6Flbtl4wxcQ/viewform?embedded=true" width="100%" height="1963" frameborder="0" marginheight="0" marginwidth="0">Loading…</iframe>
+</div>
+
+</div>
+</section>
+
+<section class="impact">
+<div class="container">
+<h2 class="section-title">Impact</h2>
+
+<p>
+By combining a guideline‑based knowledge support tool with a real‑time clinical alert system, ClinAlert strengthens healthcare delivery systems. Frontline healthcare workers gain immediate access to reliable guidance while program teams receive early alerts about patients requiring clinical review.
+</p>
+
+<p style="margin-top:15px">
+This proactive approach improves coordination among healthcare teams, promotes standardized service delivery, and ensures that important clinical interventions such as ARV regimen switches are not missed.
+</p>
+
+</div>
+</section>
+
+<div class="footer">
+<p>ClinAlert System</p>
+<p style="margin-top:8px">Clinical Decision Support • Smart Health Notifications</p>
+</div>
+
+</body>
+</html>
